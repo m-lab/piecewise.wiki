@@ -29,5 +29,5 @@ The **primary and secondary colors** reflect branding for the site’s colors. Y
 
 Click “Save” to save changes to this section.
 
-#Navigate the Visualizations
+# Navigate the Visualizations
 Within the admin interface, navigate to the “Map” tab. From there, you may scroll around the map and click on individual points to see specific user data.
