@@ -1,5 +1,3 @@
-# Piecewise Documentation
-
 This wiki contains all documentation for deploying and managing a single
 instance of the Piecewise application. Please find links to available docs in the menu.
 
