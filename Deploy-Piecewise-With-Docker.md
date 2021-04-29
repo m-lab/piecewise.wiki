@@ -39,13 +39,13 @@ If this is the first time you've run it on this system, you'll want to run the
 database migrations to initialize the database:
 
 ```
-docker-compose exec piecewise db:migrations
+docker-compose exec piecewise npm run db:migrations
 ```
 
 and then optionally seed the database with a default admin user:
 
 ```
-docker-compose exec piecewise db:seeds
+docker-compose exec piecewise npm run db:seeds
 ```
 
 By default, it runs on [http://localhost:3000](http://localhost:3000), but you
